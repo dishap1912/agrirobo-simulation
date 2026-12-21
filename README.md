@@ -95,7 +95,7 @@ AgriRobo follows a simple Sense–Think–Act approach.
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/dishap1912/AgriRobo.git
+   git clone https://github.com/dishap1912/agrirobo-simulation.git
    ```
 
 2. Open the project folder.
